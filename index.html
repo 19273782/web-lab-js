@@ -1,1 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №3 — Варіант 2 — Доманський М.Ю.</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Лабораторна робота №3. Використання DOM (Варіант 2)</h1>
+        <p class="author">Виконав студент групи <strong>КІУКІу-25-1</strong> Доманський Максім Юрійович</p>
+    </header>
 
+    <main class="workspace">
+        <section class="gallery-panel">
+            <h2>Галерея зображень (клікніть для вибору)</h2>
+            <div id="gallery" class="gallery">
+                <figure class="gallery-item active" data-title="Зображення 1">
+                    <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20300%20180%27%20preserveAspectRatio%3D%27none%27%3E%3Crect%20width%3D%27300%27%20height%3D%27180%27%20fill%3D%27%231e3a8a%27%2F%3E%3Ccircle%20cx%3D%27230%27%20cy%3D%2755%27%20r%3D%2728%27%20fill%3D%27%23fbbf24%27%2F%3E%3Cpolygon%20points%3D%270%2C180%2095%2C75%20190%2C180%27%20fill%3D%27%231e293b%27%2F%3E%3Cpolygon%20points%3D%27120%2C180%20215%2C85%20300%2C180%27%20fill%3D%27%23334155%27%2F%3E%3C%2Fsvg%3E"
+                         alt="Нічні гори під місяцем" width="260" height="150">
+                    <figcaption class="alt-caption">alt: «Нічні гори під місяцем» (260×150 px, рамка 2 px)</figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-title="Зображення 2">
+                    <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20300%20180%27%20preserveAspectRatio%3D%27none%27%3E%3Crect%20width%3D%27300%27%20height%3D%27110%27%20fill%3D%27%23f97316%27%2F%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%27110%27%20r%3D%2738%27%20fill%3D%27%23fde047%27%2F%3E%3Crect%20y%3D%27110%27%20width%3D%27300%27%20height%3D%2770%27%20fill%3D%27%230369a1%27%2F%3E%3C%2Fsvg%3E"
+                         alt="Захід сонця над океаном" width="260" height="150">
+                    <figcaption class="alt-caption">alt: «Захід сонця над океаном» (260×150 px, рамка 2 px)</figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-title="Зображення 3">
+                    <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20300%20180%27%20preserveAspectRatio%3D%27none%27%3E%3Crect%20width%3D%27300%27%20height%3D%27180%27%20fill%3D%27%230f172a%27%2F%3E%3Ccircle%20cx%3D%27150%27%20cy%3D%2790%27%20r%3D%2745%27%20fill%3D%27%236366f1%27%2F%3E%3Cellipse%20cx%3D%27150%27%20cy%3D%2790%27%20rx%3D%2795%27%20ry%3D%2718%27%20fill%3D%27none%27%20stroke%3D%27%2338bdf8%27%20stroke-width%3D%275%27%2F%3E%3C%2Fsvg%3E"
+                         alt="Планета з кільцями у космосі" width="260" height="150">
+                    <figcaption class="alt-caption">alt: «Планета з кільцями у космосі» (260×150 px, рамка 2 px)</figcaption>
+                </figure>
+
+                <figure class="gallery-item" data-title="Зображення 4">
+                    <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20300%20180%27%20preserveAspectRatio%3D%27none%27%3E%3Crect%20width%3D%27300%27%20height%3D%27125%27%20fill%3D%27%2338bdf8%27%2F%3E%3Crect%20y%3D%27125%27%20width%3D%27300%27%20height%3D%2755%27%20fill%3D%27%2316a34a%27%2F%3E%3Cpolygon%20points%3D%2770%2C130%2095%2C60%20120%2C130%27%20fill%3D%27%2314532d%27%2F%3E%3Cpolygon%20points%3D%27160%2C130%20195%2C45%20230%2C130%27%20fill%3D%27%23166534%27%2F%3E%3C%2Fsvg%3E"
+                         alt="Зелений ліс у сонячний день" width="260" height="150">
+                    <figcaption class="alt-caption">alt: «Зелений ліс у сонячний день» (260×150 px, рамка 2 px)</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <aside class="controls-panel">
+            <h2>Керування вибраним зображенням</h2>
+            <p class="selected-info">Активний елемент: <strong id="selected-name">Зображення 1</strong></p>
+
+            <div class="order-buttons">
+                <button type="button" id="btn-up">▲ Вище</button>
+                <button type="button" id="btn-down">▼ Нижче</button>
+            </div>
+
+            <form id="params-form" class="params-form">
+                <label for="img-width">Ширина (px):</label>
+                <input type="number" id="img-width" min="80" max="500" value="260">
+
+                <label for="img-height">Висота (px):</label>
+                <input type="number" id="img-height" min="60" max="400" value="150">
+
+                <label for="img-border">Товщина рамки (px):</label>
+                <input type="number" id="img-border" min="0" max="20" value="2">
+
+                <label for="img-alt">Альтернативний текст (alt):</label>
+                <input type="text" id="img-alt" value="Нічні гори під місяцем">
+
+                <button type="submit" id="btn-apply" class="btn-primary">Застосувати параметри</button>
+            </form>
+        </aside>
+    </main>
+
+    <script src="script2.js"></script>
+</body>
+</html>
