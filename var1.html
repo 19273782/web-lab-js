@@ -1,1 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №3 — Варіант 1 — Доманський М.Ю.</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Лабораторна робота №3. Використання DOM (Варіант 1)</h1>
+        <p class="author">Виконав студент групи <strong>КІУКІу-25-1</strong> Доманський Максім Юрійович</p>
+    </header>
 
+    <main class="container">
+        <section class="card">
+            <h2>Дані спостережень за температурою повітря</h2>
+            <table id="temp-table">
+                <thead>
+                    <tr>
+                        <th>Дата</th>
+                        <th>Температура (°C)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>01.07.2026</td><td>24.5</td></tr>
+                    <tr><td>02.07.2026</td><td>26.1</td></tr>
+                    <tr><td>03.07.2026</td><td>28.0</td></tr>
+                    <tr><td>04.07.2026</td><td>27.4</td></tr>
+                    <tr><td>05.07.2026</td><td>30.2</td></tr>
+                    <tr><td>06.07.2026</td><td>31.8</td></tr>
+                    <tr><td>07.07.2026</td><td>29.5</td></tr>
+                    <tr><td>08.07.2026</td><td>33.6</td></tr>
+                    <tr><td>09.07.2026</td><td>35.9</td></tr>
+                    <tr><td>10.07.2026</td><td>32.0</td></tr>
+                    <tr><td>11.07.2026</td><td>28.7</td></tr>
+                    <tr><td>12.07.2026</td><td>26.3</td></tr>
+                </tbody>
+            </table>
+
+            <div class="actions">
+                <button type="button" id="btn-find">Знайти найбільш спекотний день</button>
+            </div>
+            <div id="result" class="result-box" aria-live="polite">
+                Натисніть кнопку вище для аналізу таблиці температур.
+            </div>
+        </section>
+    </main>
+
+    <script src="script1.js"></script>
+</body>
+</html>
