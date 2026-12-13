@@ -1,1 +1,158 @@
+* {
+    box-sizing: border-box;
+}
 
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f6f9;
+    color: #222;
+}
+
+.page-header {
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    border-bottom: 2px solid #1a3c6e;
+    padding-bottom: 10px;
+}
+
+.page-header h1 {
+    margin: 0 0 6px;
+    color: #1a3c6e;
+    font-size: 24px;
+}
+
+.author {
+    margin: 0;
+    font-style: italic;
+    color: #555;
+}
+
+.workspace {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.gallery-panel,
+.controls-panel {
+    background-color: #ffffff;
+    border: 1px solid #d8dee6;
+    border-radius: 8px;
+    padding: 18px;
+}
+
+.controls-panel {
+    position: sticky;
+    top: 20px;
+}
+
+h2 {
+    margin: 0 0 14px;
+    font-size: 18px;
+    color: #2c3e50;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.gallery-item {
+    margin: 0;
+    padding: 12px;
+    border: 2px solid #e2e8f0;
+    border-radius: 6px;
+    background-color: #fafbfc;
+    cursor: pointer;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.gallery-item.active {
+    border-color: #2563eb;
+    background-color: #eff6ff;
+}
+
+.gallery-item img {
+    display: block;
+    border: 2px solid #334155;
+    border-radius: 4px;
+    max-width: 100%;
+}
+
+.alt-caption {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #475569;
+}
+
+.selected-info {
+    margin: 0 0 12px;
+    font-size: 14px;
+}
+
+.order-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.order-buttons button {
+    flex: 1;
+    padding: 9px 12px;
+    border: 1px solid #1a3c6e;
+    background-color: #ffffff;
+    color: #1a3c6e;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.order-buttons button:hover {
+    background-color: #e8f0fe;
+}
+
+.params-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.params-form label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #334155;
+}
+
+.params-form input {
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.btn-primary {
+    margin-top: 8px;
+    padding: 10px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+@media (max-width: 760px) {
+    .workspace {
+        grid-template-columns: 1fr;
+    }
+}
